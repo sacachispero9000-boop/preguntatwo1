@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Trivia Ruleta - Fusion Final</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <h1>PreguntaTwo</h1>
+    <div id="top-info" class="top-info">
+      <div class="score">Aciertos: <span id="correct-count">0</span></div>
+      <div class="score">Errores: <span id="incorrect-count">0</span></div>
+    </div>
+
+    <div id="roulette-area" class="trivia-card roulette-mode">
+      <canvas id="ruleta" width="420" height="420"></canvas>
+      <button id="spin-button" class="action-button large-button">🎯 GIRAR</button>
+      <p id="spin-feedback" class="feedback-text">Gira para elegir una categoría</p>
+    </div>
+
+    <div id="question-area" class="trivia-card question-mode" style="display:none;">
+      <p id="timer-display" class="timer-display">Tiempo: 15</p>
+      <div class="question-box">
+        <p id="question-text">Pregunta...</p>
+      </div>
+      <div id="options-container" class="options-grid"></div>
+      <p id="feedback" class="feedback-text"></p>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
